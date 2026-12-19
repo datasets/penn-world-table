@@ -1,0 +1,441 @@
+{
+  "name": "penn-world-table",
+  "title": "Penn World Table 11.0: GDP, Productivity and Capital for 185 Countries, 1950-2023",
+  "description": "Since 1980 GDP per person has grown more than twentyfold in China and sixfold in India, and South Korea overtook Japan in 2016, measured at purchasing power parity. The Penn World Table 11.0 from the Groningen Growth and Development Centre: real GDP, population, employment, hours, human capital, capital stock, productivity and price levels for 185 countries from 1950 to 2023, comparable across countries and years.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International (Penn World Table, Groningen Growth and Development Centre)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Feenstra, Robert C., Robert Inklaar and Marcel P. Timmer (2015), \"The Next Generation of the Penn World Table\", American Economic Review 105(10): 3150-3182; Penn World Table version 11.0, Groningen Growth and Development Centre",
+      "path": "https://www.rug.nl/ggdc/productivity/pwt/"
+    },
+    {
+      "title": "PWT 11.0 workbook (DataverseNL)",
+      "path": "https://dataverse.nl/api/access/datafile/554105"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "resources": [
+    {
+      "name": "pwt",
+      "path": "data/pwt.csv",
+      "title": "Penn World Table 11.0, one row per country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "countrycode",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "countrycode",
+            "type": "string",
+            "description": "3-letter ISO country code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "currency_unit",
+            "type": "string",
+            "description": "Currency unit."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Year."
+          },
+          {
+            "name": "rgdpe",
+            "type": "number",
+            "description": "Expenditure-side real GDP at chained PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "rgdpo",
+            "type": "number",
+            "description": "Output-side real GDP at chained PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "pop",
+            "type": "number",
+            "description": "Population (in millions)."
+          },
+          {
+            "name": "emp",
+            "type": "number",
+            "description": "Number of persons engaged (in millions)."
+          },
+          {
+            "name": "avh",
+            "type": "number",
+            "description": "Average annual hours worked by persons engaged."
+          },
+          {
+            "name": "hc",
+            "type": "number",
+            "description": "Human capital index, based on years of schooling and returns to education; see Human capital in PWT9."
+          },
+          {
+            "name": "ccon",
+            "type": "number",
+            "description": "Real consumption of households and government, at current PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "cda",
+            "type": "number",
+            "description": "Real domestic absorption, (real consumption plus investment), at current PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "cgdpe",
+            "type": "number",
+            "description": "Expenditure-side real GDP at current PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "cgdpo",
+            "type": "number",
+            "description": "Output-side real GDP at current PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "cn",
+            "type": "number",
+            "description": "Capital stock at current PPPs (in mil. 2021US$)."
+          },
+          {
+            "name": "ck",
+            "type": "number",
+            "description": "Capital services levels at current PPPs (USA=1)."
+          },
+          {
+            "name": "ctfp",
+            "type": "number",
+            "description": "TFP level at current PPPs (USA=1)."
+          },
+          {
+            "name": "cwtfp",
+            "type": "number",
+            "description": "Welfare-relevant TFP levels at current PPPs (USA=1)."
+          },
+          {
+            "name": "rgdpna",
+            "type": "number",
+            "description": "Real GDP at constant 2021 national prices (in mil. 2021US$)."
+          },
+          {
+            "name": "rconna",
+            "type": "number",
+            "description": "Real consumption at constant 2021 national prices (in mil. 2021US$)."
+          },
+          {
+            "name": "rdana",
+            "type": "number",
+            "description": "Real domestic absorption at constant 2021 national prices (in mil. 2021US$)."
+          },
+          {
+            "name": "rnna",
+            "type": "number",
+            "description": "Capital stock at constant 2021 national prices (in mil. 2021US$)."
+          },
+          {
+            "name": "rkna",
+            "type": "number",
+            "description": "Capital services at constant 2021 national prices (2021=1)."
+          },
+          {
+            "name": "rtfpna",
+            "type": "number",
+            "description": "TFP at constant national prices (2021=1)."
+          },
+          {
+            "name": "rwtfpna",
+            "type": "number",
+            "description": "Welfare-relevant TFP at constant national prices (2021=1)."
+          },
+          {
+            "name": "labsh",
+            "type": "number",
+            "description": "Share of labour compensation in GDP at current national prices."
+          },
+          {
+            "name": "irr",
+            "type": "number",
+            "description": "Real internal rate of return."
+          },
+          {
+            "name": "delta",
+            "type": "number",
+            "description": "Average depreciation rate of the capital stock."
+          },
+          {
+            "name": "xr",
+            "type": "number",
+            "description": "Exchange rate, national currency/USD (market+estimated)."
+          },
+          {
+            "name": "pl_con",
+            "type": "number",
+            "description": "Price level of CCON (PPP/XR), price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_da",
+            "type": "number",
+            "description": "Price level of CDA (PPP/XR), price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_gdpo",
+            "type": "number",
+            "description": "Price level of CGDPo (PPP/XR), price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "i_cig",
+            "type": "string",
+            "description": "Whether relative prices for consumption, investment and government are from an ICP benchmark, interpolated or extrapolated: Benchmark, Interpolated, Extrapolated, or an ICP PPP time-series label."
+          },
+          {
+            "name": "i_xm",
+            "type": "string",
+            "description": "Whether relative prices of exports and imports are benchmark, interpolated or extrapolated: Benchmark, Interpolated or Extrapolated."
+          },
+          {
+            "name": "i_xr",
+            "type": "string",
+            "description": "Whether the exchange rate is market-based or estimated: Market-based or Estimated."
+          },
+          {
+            "name": "i_outlier",
+            "type": "string",
+            "description": "Whether the observation on the GDP price level is an outlier: Regular or Outlier (PWT flags such years, for example Venezuela from 2016; use them with care)."
+          },
+          {
+            "name": "i_irr",
+            "type": "string",
+            "description": "Whether the real internal rate of return (irr) is an outlier: Regular, Low capital share, Lower bound or Outlier."
+          },
+          {
+            "name": "cor_exp",
+            "type": "number",
+            "description": "Correlation between expenditure shares of the country and the US (benchmark observations only)."
+          },
+          {
+            "name": "csh_c",
+            "type": "number",
+            "description": "Share of household consumption at current PPPs."
+          },
+          {
+            "name": "csh_i",
+            "type": "number",
+            "description": "Share of gross capital formation at current PPPs."
+          },
+          {
+            "name": "csh_g",
+            "type": "number",
+            "description": "Share of government consumption at current PPPs."
+          },
+          {
+            "name": "csh_x",
+            "type": "number",
+            "description": "Share of merchandise exports at current PPPs."
+          },
+          {
+            "name": "csh_m",
+            "type": "number",
+            "description": "Share of merchandise imports at current PPPs."
+          },
+          {
+            "name": "csh_r",
+            "type": "number",
+            "description": "Share of residual trade and GDP statistical discrepancy at current PPPs."
+          },
+          {
+            "name": "pl_c",
+            "type": "number",
+            "description": "Price level of household consumption, price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_i",
+            "type": "number",
+            "description": "Price level of capital formation, price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_g",
+            "type": "number",
+            "description": "Price level of government consumption, price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_x",
+            "type": "number",
+            "description": "Price level of exports, price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_m",
+            "type": "number",
+            "description": "Price level of imports, price level of USA GDPo in 2021=1."
+          },
+          {
+            "name": "pl_n",
+            "type": "number",
+            "description": "Price level of the capital stock, price level of USA in 2021=1."
+          },
+          {
+            "name": "pl_k",
+            "type": "number",
+            "description": "Price level of the capital services, price level of USA=1."
+          }
+        ]
+      }
+    },
+    {
+      "name": "variables",
+      "path": "data/variables.csv",
+      "title": "Definitions of the Penn World Table variables",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "variable"
+        ],
+        "fields": [
+          {
+            "name": "variable",
+            "type": "string",
+            "description": "Variable name, as the column in data/pwt.csv."
+          },
+          {
+            "name": "definition",
+            "type": "string",
+            "description": "Definition and unit, from the PWT legend."
+          },
+          {
+            "name": "group",
+            "type": "string",
+            "description": "Group of variables in the PWT legend."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "gdp-per-person",
+      "title": "Since 1980 GDP per person has grown more than twentyfold in China and sixfold in India",
+      "description": "Real GDP per person (expenditure side, chained purchasing power parities, 2021 US dollars), log scale, 1950-2023, selected countries (Penn World Table 11.0).",
+      "resources": [
+        "pwt"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "filter": {
+              "field": "countrycode",
+              "oneOf": [
+                "USA",
+                "JPN",
+                "KOR",
+                "CHN",
+                "IND"
+              ]
+            }
+          },
+          {
+            "filter": "datum.rgdpe != null && datum.rgdpe !== '' && datum.pop != null && datum.pop !== ''"
+          },
+          {
+            "calculate": "toNumber(datum.rgdpe) / toNumber(datum.pop)",
+            "as": "gdppc"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "{'USA':'United States','JPN':'Japan','KOR':'South Korea','CHN':'China','IND':'India'}[datum.countrycode]",
+            "as": "Country"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                1950,
+                2023
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 8
+            }
+          },
+          "y": {
+            "field": "gdppc",
+            "type": "quantitative",
+            "scale": {
+              "type": "log"
+            },
+            "axis": {
+              "title": "GDP per person, 2021 dollars at PPP (log scale)",
+              "format": "$,.0f"
+            }
+          },
+          "color": {
+            "field": "Country",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "United States",
+                "Japan",
+                "South Korea",
+                "China",
+                "India"
+              ],
+              "range": [
+                "#111827",
+                "#6b7280",
+                "#0f766e",
+                "#b91c1c",
+                "#c2410c"
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "Country"
+            },
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "gdppc",
+              "type": "quantitative",
+              "format": "$,.0f",
+              "title": "GDP per person"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
