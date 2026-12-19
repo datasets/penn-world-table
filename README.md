@@ -2,9 +2,9 @@ Since 1980 GDP per person has grown more than twentyfold in China, from about $1
 
 ## What stands out
 
-- **The richest countries are about 200 times as rich as the poorest**: GDP per person in 2023 ranged from $127,000 in Qatar and $119,000 in Luxembourg to under $1,000 in Burundi, Yemen and South Sudan.
+- **The richest countries are about 200 times as rich as the poorest**: GDP per person in 2023 ranged from $127,000 in Qatar and $119,000 in Luxembourg to under $1,000 in Burundi, Yemen and South Sudan (leaving out Venezuela, whose figures PWT flags as outliers).
 - **The United States has grown about fourfold since 1950**, from $17,500 to $74,700 per person; Japan grew thirteenfold but has barely grown since the early 2000s.
-- **Some figures are not usable as they stand**: PWT flags Venezuela's price levels as outliers from 2016, during its hyperinflation; on these figures its GDP per person falls to under $100 in 2023.
+- **Some figures are not usable as they stand**: PWT flags Venezuela's price levels as outliers from 2015, through its hyperinflation; on these figures its GDP per person falls to under $100 in 2023.
 
 ## Data
 

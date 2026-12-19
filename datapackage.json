@@ -199,7 +199,7 @@
           {
             "name": "i_cig",
             "type": "string",
-            "description": "Whether relative prices for consumption, investment and government are from an ICP benchmark, interpolated or extrapolated: Benchmark, Interpolated, Extrapolated, or an ICP PPP time-series label."
+            "description": "Whether relative prices for consumption, investment and government are benchmark, interpolated or extrapolated: Benchmark, Interpolated, Extrapolated, \"ICP PPP timeseries: benchmark or interpolated\" or \"ICP PPP timeseries: extrapolated\"."
           },
           {
             "name": "i_xm",
@@ -214,7 +214,7 @@
           {
             "name": "i_outlier",
             "type": "string",
-            "description": "Whether the observation on the GDP price level is an outlier: Regular or Outlier (PWT flags such years, for example Venezuela from 2016; use them with care)."
+            "description": "Whether the observation on the GDP price level is an outlier: Regular or Outlier (PWT flags such years, for example Venezuela from 2015; use them with care)."
           },
           {
             "name": "i_irr",
